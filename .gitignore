@@ -1,6 +1,6 @@
 # Build artifacts
 tiny-debian-build/
-*.iso
+
 *.squashfs
 
 # OS specific
