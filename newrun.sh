@@ -8,4 +8,5 @@ echo "deb [signed-by=/usr/share/keyrings/yarn-archive-keyring.gpg] https://dl.ya
 sudo apt-get update -o Acquire::ForceIPv4=true
 sudo bash scripts/build-tinydebian.sh
 #zip into parts with max size of 50m into zip/
-zip -s 50m -r ./zip/tinydebian.zip /root/tiny-debian-build/TinyDebian-amd64.iso
+# zip -s 50m -r ./zip/tinydebian.zip /root/tiny-debian-build/TinyDebian-amd64.iso
+sudo zip -s 50m -r output.zip /root/tiny-debian-build/TinyDebian-amd64.iso
